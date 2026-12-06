@@ -30,7 +30,7 @@ a rogue plugin can't switch the codec to CELT behind your back.
 - It hooks `sv_voicecodec` and restores the locked value immediately when anything else changes it.
 - It logs `BLOCKED sv_voicecodec change ...` to SourceMod's error log and tells in-game admins.
 - It never kicks or bans anyone. It only restores the cvar and reports.
-- Optional Discord report: if the server runs [SourceCord](https://github.com/Heapons/SourceCord) and
+- Optional Discord report: if the server runs [SourceCord](https://github.com/johnqherman/SourceCord) and
   the [REST in Pawn](https://github.com/ErikMinekus/sm-ripext) extension, a blocked change is also
   posted to the webhook in SourceCord's config (`configs/sourcecord.cfg`, `"Discord"` >
   `"webhook_url"`). Reports are limited to one a minute. The URL is read from that file at runtime
